@@ -1,6 +1,6 @@
 require("nvchad.configs.lspconfig").defaults()
 
-local servers = { "html", "cssls",  "bashls" }
+local servers = { "html", "cssls",  "bashls", "pylsp", "gopls", "cmake" }
 
 vim.lsp.enable(servers)
 vim.lsp.enable('clangd')

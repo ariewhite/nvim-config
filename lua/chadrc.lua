@@ -6,7 +6,7 @@
 local M = {}
 
 M.base46 = {
-	theme = "nano-light",
+	theme = "aquarium",
 
 	-- hl_override = {
 	-- 	Comment = { italic = true },
